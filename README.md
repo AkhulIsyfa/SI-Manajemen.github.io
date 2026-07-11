@@ -19,11 +19,3 @@ $ php spark migrate
 # Run the app
 $ php spark serve
 ```
-
-## License
-
-MIT
-
----
-
-> Website [anandanesia](https://www.anandanesia.com/aplikasi-pertanian-berbasis-web-menggunakan-php-codeigniter-4/) &nbsp;&middot;&nbsp;
